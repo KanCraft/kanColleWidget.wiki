@@ -54,7 +54,7 @@ chrome.runtime.sendMessage(kcwExtId,request,function(response) {
     console.log(response);
 });
 ```
-subscribeしているイベントを受け付けるクライアントサイドのサンプルです.
+subscribeしているイベントを受け取るクライアントサイドのサンプルです.
 ```javascript
 // Define subscriber.
 // Listening
