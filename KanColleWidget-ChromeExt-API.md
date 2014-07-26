@@ -19,6 +19,7 @@ KanColleWidgetは「艦これ」でのユーザアクティビティをフック
 {
     path: "/api/subscribe", // required string
     params: { // optional Object
+        // !!caution!! `filter` is not implemented yet
         filter: ["mission"] // optional []string
     }
 }
