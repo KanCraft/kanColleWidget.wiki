@@ -42,6 +42,24 @@ requestが受け付けられた場合、`status.code`は200が返り、`error`�
     }
 }
 ```
+## payload
+正常にsubscribeできている場合は、艦これウィジェット内でイベントをフックしたときに以下のデータが`chrome.runtime.sendMessage`によって送信されます.
+```javascript
+// payload
+{
+    timestamp: 1406361612543, // time payload sent
+    event: {
+        target: "createship", // "mission", "nyukyo" or "createsip"
+        type: "created", // "created" only so far
+        finish: 1406362691542, // timestamp when this target finish
+        params: { // appended parameters
+            format: "第%d建造ドックでの建造作業がまもなく完了します", // notification format user defined
+            id: 4, // the identifier for the target (maybe used with format)
+            label: "建造完了" // the label of notification
+        }
+    }
+}
+```
 ## sample
 下記のサンプルでは、全てのイベントに対してsubscribeを登録します.
 ```javascript
