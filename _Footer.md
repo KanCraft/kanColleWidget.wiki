@@ -1,0 +1,1 @@
+Thanks to [艦隊これくしょん](http://www.dmm.com/netgame/feature/kancolle.html), [DMMオンラインゲーム](http://www.dmm.com/netgame/), and [井口裕香](http://www.whv-amusic.com/iguchiyuka/).
