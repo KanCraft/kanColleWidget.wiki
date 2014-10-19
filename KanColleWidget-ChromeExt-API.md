@@ -25,22 +25,11 @@ KanColleWidgetは「艦これ」でのユーザアクティビティをフック
 }
 ````
 ## response
-requestが受け付けられた場合、`status.code`は200が返り、`error`はundefinedとなります.
-一方、requestが受け付けられなかった場合、`status.code`は200以外が返り、`result`はundefinedになります.
 ```javascript
 // response
 {
-    status: { // `status` must returns
-        code: 200, // int
-        text: "OK" // string
-    },
-    result: { // `result` returns only if status.code == 200
-        accepted: ["mission"]
-    },
-    error: { // `error` returns if status.code != 200
-        code: 1001, // int
-        text: "Registration denied by user"
-    }
+    status: 201,
+    message: "Your app started subscribing."
 }
 ```
 ## payload
@@ -48,15 +37,20 @@ requestが受け付けられた場合、`status.code`は200が返り、`error`�
 ```javascript
 // payload
 {
-    timestamp: 1406361612543, // time payload sent
+    timestamp: 1413681971814,// payloadが送信された時間
     event: {
-        target: "createship", // "mission", "nyukyo" or "createsip"
-        type: "created", // "created" only so far
-        finish: 1406362691542, // timestamp when this target finish
-        params: { // appended parameters
-            format: "第%d建造ドックでの建造作業がまもなく完了します", // notification format user defined
-            id: 4, // the identifier for the target (maybe used with format)
-            label: "建造完了" // the label of notification
+        target: "mission",
+        type: "created",
+        finish: 1413683171797,// event.target(="mission")が終わる時間
+        params: {
+            format: "遠征帰投%d艦隊がまもなく帰投します",
+            key: 2,// 遠征・疲労回復の場合は艦隊ID、それ以外の場合はドックIDになります
+            label: "遠征帰投",// イベントの短縮名
+            unit: "艦隊",// 遠征・疲労回復の場合は"艦隊"、それ以外の場合は"ドック"になります
+            optional: {
+                missionId: 1,// 手動で登録した場合など該当が無い場合は0になります
+                title: "練習航海"
+            }
         }
     }
 }
