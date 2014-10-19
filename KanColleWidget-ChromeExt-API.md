@@ -6,7 +6,7 @@ KanColleWidgetは「艦これ」でのユーザアクティビティをフック
 
 # Overview
 
-- [Subscribe API](https://github.com/otiai10/kanColleWidget/wiki/WidgetAPI#subscribe-api)
+- [Subscribe API](https://github.com/otiai10/kanColleWidget/wiki/KanColleWidget-ChromeExt-API#subscribe-api)
 
 # Subscribe API
 
