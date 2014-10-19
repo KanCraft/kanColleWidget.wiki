@@ -8,7 +8,7 @@ KanColleWidgetは「艦これ」でのユーザアクティビティをフック
 
 - [Subscribe API](https://github.com/otiai10/kanColleWidget/wiki/WidgetAPI#subscribe-api)
 
-# `Subscribe` API
+# Subscribe API
 
 **Subscribe API**を利用することで、クライアントは艦これウィジェット内でフックできたイベントとその付随する情報（遠征IDや建造終了時間など）をリアルタイムでSubscribeすることができます.
 
