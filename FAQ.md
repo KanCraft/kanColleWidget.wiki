@@ -9,3 +9,15 @@ Chromeの拡張機能は、[GoogleChromeのポリシー](https://developer.chrom
 
 参考
 - [Chrome拡張機能をマニュアル操作でアップデートする方法 : ライフハッカー［日本版］ ](http://www.lifehacker.jp/2011/06/110530chromeupdate.html)
+
+# スクショのショートカットってどうやんの
+
+`Ctrl` + `Shift` + `0`（テンキーじゃないほう）で撮れます。
+
+スクショのショートカットは、APPモードでは[0.6.0.2](https://github.com/otiai10/kanColleWidget/releases/tag/v0.6.0.2)、WHITEモードでは[1.3.8.1](https://github.com/otiai10/kanColleWidget/releases/tag/v1.3.8.1)から利用できるようになっています。
+
+しかし、再インストール・再起動でも全く反応が無い場合は、以下のことを試してみてください。
+
+1. Chrome拡張機能管理画面`chrome://extensions/`へ行く
+2. 一番下にある[キーボードショートカット](https://pbs.twimg.com/media/Bqs2GFtCYAE1sVz.png)を押す
+3. ごにょごにょする
