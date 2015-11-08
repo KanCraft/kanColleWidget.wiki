@@ -21,3 +21,8 @@ Chromeの拡張機能は、[GoogleChromeのポリシー](https://developer.chrom
 1. Chrome拡張機能管理画面`chrome://extensions/`へ行く
 2. 一番下にある[キーボードショートカット](https://pbs.twimg.com/media/Bqs2GFtCYAE1sVz.png)を押す
 3. ごにょごにょする
+
+# プレー画面の最前面固定をしたいんですけど
+
+参照: https://github.com/otiai10/kanColleWidget/issues/581
+
