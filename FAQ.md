@@ -75,3 +75,13 @@ Windowsの問題っぽい？
 # Twitter連携で投稿できねえんだけど
 
 認証が古い気がします。リッチな設定から[スクショ撮った画像をツイッター連携で投稿する]のチェックボックスを1回外して、もっかいやってみてください
+
+# 艦これウィジェットの窓だけ音声をミュートしたい
+
+- `chrome://extensions` のページに行く
+- 最下部の `keyboard shortcuts` をクリック
+- 好きなように設定
+
+![screen shot 2016-08-13 at 1 13 49 am](https://cloud.githubusercontent.com/assets/931554/17629090/99f50b6a-60f3-11e6-8bdc-d6b0229175d1.png)
+
+see also https://github.com/otiai10/kanColleWidget/issues/361
