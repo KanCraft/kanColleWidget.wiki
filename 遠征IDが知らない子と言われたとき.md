@@ -8,6 +8,6 @@
 npm run add-mission id=5 title=海上護衛任務 time=1h30m
 ```
 
-参考: [艦これwiki](http://wikiwiki.jp/kancolle/?%B1%F3%C0%AC#h2_content_1_4)
+- 参考: [艦これwiki](http://wikiwiki.jp/kancolle/?%B1%F3%C0%AC#h2_content_1_4)
 
 pull-reqお待ちしております。
