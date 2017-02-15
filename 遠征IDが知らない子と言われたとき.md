@@ -1,6 +1,6 @@
 遠征IDが知らない子と言われた場合、遠征カタログにこの遠征IDが登録されていない可能性があります。<br>登録されている遠征ID一覧は以下のリンクで確認することができます。
 
-- [missions.json](https://github.com/otiai10/kanColleWidget/blob/v2/master/src/js/Components/Models/Queue/missions.json)
+- [missions.json](https://github.com/otiai10/kanColleWidget/blob/develop/src/js/Components/Models/Queue/missions.json)
 
 また、このファイルへのコミットは（もちろん直接編集してもいいんですが）、以下のコマンドで簡単にできます。
 
