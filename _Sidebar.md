@@ -1,1 +1,6 @@
-[otiai10のほしいものリスト](http://amzn.asia/gcfSao6)
+- スライド『加賀さんと僕』
+  - [紹介と説明](https://www.slideshare.net/otiai10/ss-26631311)
+  - [課題と実装](https://www.slideshare.net/otiai10/ss-26908975)
+  - [新機能（当時）](https://www.slideshare.net/otiai10/ss-29156715)
+  - [後悔と教訓](https://www.slideshare.net/otiai10/4-30874816)
+- [otiai10のほしいものリスト](http://amzn.asia/gcfSao6)
