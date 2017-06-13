@@ -1,0 +1,1 @@
+[otiai10のほしいものリスト](http://amzn.asia/gcfSao6)
