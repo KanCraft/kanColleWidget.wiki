@@ -1,1 +1,7 @@
-工事中
+# 手動でChrome拡張をアップデートしたい
+
+Chromeの拡張機能は、[GoogleChromeのポリシー](https://developer.chrome.com/extensions/autoupdate)にのっとってChrome再起動時に[自動でアップデート](https://support.google.com/chrome_webstore/answer/1054246?hl=ja)されるようになっています。しかし、今すぐ手動でアップデートしたい場合は、以下の手順に従ってやってみてください。
+
+1. Chromeブラウザでアドレス欄に`chrome://extensions`と入力してアクセスする
+2. 右上の`デベロッパー モード`のチェックボックスにチェックを入れる
+3. すぐ下に現れる`拡張機能を今すぐ更新`をクリックする
