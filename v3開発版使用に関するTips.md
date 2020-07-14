@@ -9,6 +9,21 @@
 1. [Googleグループ](https://groups.google.com/forum/#!forum/kcwidget)に参加する
 1. [Chrome ウェブストア](https://chrome.google.com/webstore/detail/test-%E8%89%A6%E3%81%93%E3%82%8C%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88/egkgleinehaapbpijnlpbllfeejjpceb)からダウンロードする
 
+### zipファイルをダウンロードして使用する方法
+
+*NOTE*: 将来的に対応
+
+[Releaseページ](https://github.com/otiai10/kanColleWidget/releases)からzipファイルをダウンロードして使用することもできます。
+
+*TODO*: ファイル名・ディレクトリ名をCIに合わせて修正
+
+1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases)からビルド済みのzipファイル(`XXXXX.zip`)をダウンロードする
+1. ダウンロードしたzipファイルを解凍する
+1. Google Chromeを開き、[拡張機能一覧](chrome://extensions/)を開く
+1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを選択する(例: `C:¥My Documents¥kanColleWidget`)
+
+拡張機能バーにアイコンが表示されない場合は、艦これウィジェットが有効化されている(スイッチが青になっている)か確認してください
+
 ## v3alpha使用上の注意
 
 - v2とv3の両方をインストールしているブラウザでv2を使用するときは(v3がv2に干渉するため)**v3をオフにする**
