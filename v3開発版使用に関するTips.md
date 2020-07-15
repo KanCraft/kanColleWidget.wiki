@@ -1,5 +1,3 @@
-(English follows)
-
 # 概要
 
 艦これウィジェットv3開発版(alpha)を使用する上でのTipsおよび注意点
@@ -44,23 +42,3 @@
 
 <blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">「アルファ版のテスト」っていうのは「開発段階のプロダクトに要望やバグのフィードバックをもらう」ことが目的なので、そういうつもりがなくて単に「最良のUX」だけを享受したいお客様はリリース版使っといてください、ということに過ぎないです。<a href="https://twitter.com/hashtag/%E8%89%A6%E3%81%93%E3%82%8C%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#艦これウィジェット</a></p>&mdash; エロリツイート先生 (@otiai10) <a href="https://twitter.com/otiai10/status/1043724903927623680?ref_src=twsrc%5Etfw">2018年9月23日</a></blockquote>
 <blockquote class="twitter-tweet" data-conversation="none" data-lang="ja"><p lang="ja" dir="ltr">なお、v3に関しては、僕自身「艦これ」をそんなに日常的にやってないので、<br><br>1. 技術的に面白そうなことをやる<br>2. 少数の人のためにやる<br><br>ということを心がけています。もうユーザー数を増やすつもりも無いですし、ゆっくりと良いものを公開していければいいな、と思っています。<a href="https://twitter.com/hashtag/%E8%89%A6%E3%81%93%E3%82%8C%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#艦これウィジェット</a></p>&mdash; エロリツイート先生 (@otiai10) <a href="https://twitter.com/otiai10/status/1043726816752463872?ref_src=twsrc%5Etfw">2018年9月23日</a></blockquote>
-
----
-
-# How to use staging version app
-
-1. join the [Google group](https://groups.google.com/forum/#!forum/kcwidget)
-1. install from [Chrome web store](https://chrome.google.com/webstore/detail/test-%E8%89%A6%E3%81%93%E3%82%8C%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88/egkgleinehaapbpijnlpbllfeejjpceb)
-
-## attention
-
-- Turn off v3 app when you use v2 if you install both of v2 and v3 apps to your browser
-- Close and restart v3 window when you update v3 app (to load new scripts)
-
-## How to give your feedbacks
-
-You can open new topic in the [user group](https://groups.google.com/forum/#!forum/kcwidget) to give feedbacks to other testers and developers.
-
-It'll be helpful: attach screenshots or logs of developer tools (NOT Required!)
-
-enjoy your cruise!
