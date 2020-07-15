@@ -14,7 +14,7 @@
 1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からビルド済みのzipファイル(`kcwidget.zip`)をダウンロードする
 1. ダウンロードしたzipファイルを解凍する
 1. Google Chromeを開き、**拡張機能一覧**(`chrome://extensions/`)を開く
-1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを指定する(例: `C:¥My Documents¥release¥release¥kcwidget`)
+1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを指定する(例: `C:¥My Documents¥release¥kcwidget`)
     - 拡張機能バーにアイコンが表示されない場合は、艦これウィジェットが有効化されている(スイッチが青になっている)か確認してください
 
 *▼Releaseページのダウンロード用ファイル*
