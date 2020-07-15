@@ -9,18 +9,21 @@
 
 ### zipファイルをダウンロードして使用する方法
 
-*NOTE*: 将来的に対応
+[Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からzipファイルをダウンロードして使用することもできます。
 
-[Releaseページ](https://github.com/otiai10/kanColleWidget/releases)からzipファイルをダウンロードして使用することもできます。
-
-*TODO*: ファイル名・ディレクトリ名をCIに合わせて修正
-
-1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases)からビルド済みのzipファイル(`XXXXX.zip`)をダウンロードする
+1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からビルド済みのzipファイル(`kcwidget.zip`)をダウンロードする
 1. ダウンロードしたzipファイルを解凍する
-1. Google Chromeを開き、[拡張機能一覧](chrome://extensions/)を開く
-1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを選択する(例: `C:¥My Documents¥kanColleWidget`)
+1. Google Chromeを開き、**拡張機能一覧**(`chrome://extensions/`)を開く
+1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを指定する(例: `C:¥My Documents¥release¥release¥kcwidget`)
+    - 拡張機能バーにアイコンが表示されない場合は、艦これウィジェットが有効化されている(スイッチが青になっている)か確認してください
 
-拡張機能バーにアイコンが表示されない場合は、艦これウィジェットが有効化されている(スイッチが青になっている)か確認してください
+*▼Releaseページのダウンロード用ファイル*
+
+<img width="800" alt="assets > kcwidget.zip" src="https://user-images.githubusercontent.com/24819529/87521600-90495680-c6bf-11ea-89db-0ee6589e61a9.png">
+
+*▼拡張機能一覧で解凍したフォルダを読み込んだ状態*
+
+<img width="512" alt="拡張機能一覧" src="https://user-images.githubusercontent.com/24819529/87523146-832d6700-c6c1-11ea-879b-28b36dec3c01.png">
 
 ## v3alpha使用上の注意
 
