@@ -14,6 +14,8 @@
 1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からビルド済みのzipファイル(`kcwidget.zip`)をダウンロードする
 1. ダウンロードしたzipファイルを解凍する
 1. Google Chromeを開き、**拡張機能一覧**(`chrome://extensions/`)を開く
+1. [ディベロッパーモード]をオンにする(ver.83.0.4103.116の場合ナビゲーションバー右)
+    - 参考: 📄[FAQ > 手動でChrome拡張をアップデートしたい · KanCraft/kanColleWidget Wiki](https://github.com/KanCraft/kanColleWidget/wiki/FAQ#%E6%89%8B%E5%8B%95%E3%81%A7chrome%E6%8B%A1%E5%BC%B5%E3%82%92%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E3%81%97%E3%81%9F%E3%81%84)
 1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを指定する(例: `C:¥My Documents¥release¥kcwidget`)
     - 拡張機能バーにアイコンが表示されない場合は、艦これウィジェットが有効化されている(スイッチが青になっている)か確認してください
 
