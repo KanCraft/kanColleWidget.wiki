@@ -9,6 +9,8 @@
 
 ### zipファイルをダウンロードして使用する方法
 
+*CAUTION*: 自動ファイル生成フローは現在調整中であり、ビルド済みzipファイルが配置されていないことがあります。(2020/07/17 16:45JST現在)
+
 [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からzipファイルをダウンロードして使用することもできます。
 
 1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からビルド済みのzipファイル(`kcwidget.zip`)をダウンロードする
