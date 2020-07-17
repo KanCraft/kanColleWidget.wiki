@@ -9,8 +9,6 @@
 
 ### zipファイルをダウンロードして使用する方法
 
-*CAUTION*: 自動ファイル生成フローは現在調整中であり、ビルド済みzipファイルが配置されていないことがあります。(2020/07/17 16:45JST現在)
-
 [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からzipファイルをダウンロードして使用することもできます。
 
 1. [Releaseページ](https://github.com/otiai10/kanColleWidget/releases/latest)からビルド済みのzipファイル(`kcwidget.zip`)をダウンロードする
@@ -19,7 +17,7 @@
 1. [パッケージ化されていない拡張機能を読み込む]をクリックし、艦これウィジェットのフォルダを指定する(例: `C:¥My Documents¥release¥kcwidget`)
     - 拡張機能バーにアイコンが表示されない場合は、艦これウィジェットが有効化されている(スイッチが青になっている)か確認してください
 
-*▼Releaseページのダウンロード用ファイル*
+*▼Releaseページのダウンロード用ファイル(閉じている場合はAssetsをクリックして展開)*
 
 <img width="800" alt="assets > kcwidget.zip" src="https://user-images.githubusercontent.com/24819529/87521600-90495680-c6bf-11ea-89db-0ee6589e61a9.png">
 
