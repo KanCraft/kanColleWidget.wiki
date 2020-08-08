@@ -2,11 +2,19 @@
 
 ## v3のバグ報告・フィードバックはどこからすればいい？
 
-[GitHubでissueを立ててください](https://github.com/KanCraft/kanColleWidget/issues/new)
+[GitHubでissueを立て](https://github.com/KanCraft/kanColleWidget/issues/new)るか[艦これウィジェットちゃん](https://twitter.com/KanColleWidget)にリプライを送ってください
 
 ## 急にUIが変わったんだけど？
 
 2020/08/08にv3がストアリリースされました
+
+## 〇〇は再実装しないの？
+
+[Issues](https://github.com/KanCraft/kanColleWidget/issues)になければ[フィードバックをください](#v3のバグ報告・フィードバックはどこからすればいい？)
+
+(技術的・ルール的に無理だったりして実装できないこともあります)
+
+## v3のバグ報告・フィードバックはどこからすればいい？
 
 ## 窓内スクショ・ミュートボタンはどこ？
 
