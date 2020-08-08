@@ -1,5 +1,9 @@
 # v3の機能について
 
+## v3のバグ報告・フィードバックはどこからすればいい？
+
+[GitHubでissueを立ててください](https://github.com/KanCraft/kanColleWidget/issues/new)
+
 ## 急にUIが変わったんだけど？
 
 2020/08/08にv3がストアリリースされました
