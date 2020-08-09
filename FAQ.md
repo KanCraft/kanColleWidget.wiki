@@ -16,6 +16,17 @@ GitHub Issuesに上がっているものが優先的に対応されるのでTwit
 
 (技術的・ルール的に無理だったりして実装できないこともあります)
 
+## v2に戻せないの？
+
+どうしてもv2を使いたい場合はこれらのページが参考になります
+
+- [ひきつづきv1を使いつづける方法 · KanCraft/kanColleWidget Wiki](https://github.com/KanCraft/kanColleWidget/wiki/%E3%81%B2%E3%81%8D%E3%81%A4%E3%81%A5%E3%81%8Dv1%E3%82%92%E4%BD%BF%E3%81%84%E3%81%A4%E3%81%A5%E3%81%91%E3%82%8B%E6%96%B9%E6%B3%95)
+- [v3開発版使用に関するTips > zipファイルをダウンロードして使用する方法 · KanCraft/kanColleWidget Wiki](https://github.com/KanCraft/kanColleWidget/wiki/v3%E9%96%8B%E7%99%BA%E7%89%88%E4%BD%BF%E7%94%A8%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8BTips#zip%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%97%E3%81%A6%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+
+v2の最終リリース: [Release 2.1.8 · KanCraft/kanColleWidget](https://github.com/KanCraft/kanColleWidget/releases/tag/2.1.8)
+
+v2のコードが今後メンテされることはないので、v3で不足している機能については是非[フィードバックをください](#v3のバグ報告・フィードバックはどこからすればいい？)
+
 ## スクリーンショットはどうやって撮れる？
 
 - ダッシュボードの ⚓️ をクリックする
