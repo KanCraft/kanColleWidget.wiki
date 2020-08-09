@@ -12,7 +12,7 @@ GitHub Issuesに上がっているものが優先的に対応されるのでTwit
 
 ## 〇〇は再実装しないの？
 
-[Issues](https://github.com/KanCraft/kanColleWidget/issues)になければ[フィードバックをください](#v3のバグ報告・フィードバックはどこからすればいい？)
+[Issues](https://github.com/KanCraft/kanColleWidget/issues)になければ[フィードバックをください](#v3のバグ報告・フィードバックはどこからすればいい)
 
 (技術的・ルール的に無理だったりして実装できないこともあります)
 
@@ -25,7 +25,7 @@ GitHub Issuesに上がっているものが優先的に対応されるのでTwit
 
 v2の最終リリース: [Release 2.1.8 · KanCraft/kanColleWidget](https://github.com/KanCraft/kanColleWidget/releases/tag/2.1.8)
 
-v2のコードが今後メンテされることはないので、v3で不足している機能については是非[フィードバックをください](#v3のバグ報告・フィードバックはどこからすればいい？)
+v2のコードが今後メンテされることはないので、v3で不足している機能については是非[フィードバックをください](#v3のバグ報告・フィードバックはどこからすればいい)
 
 ## スクリーンショットはどうやって撮れる？
 
