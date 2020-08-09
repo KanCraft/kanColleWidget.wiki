@@ -4,6 +4,8 @@
 
 [GitHubでissueを立て](https://github.com/KanCraft/kanColleWidget/issues/new)るか[艦これウィジェットちゃん](https://twitter.com/KanColleWidget)にリプライを送ってください
 
+GitHub Issuesに上がっているものが優先的に対応されるのでTwitterでのリプライはGitHubを使えない場合の補助として考えてください
+
 ## 急にUIが変わったんだけど？
 
 2020/08/08にv3がストアリリースされました
