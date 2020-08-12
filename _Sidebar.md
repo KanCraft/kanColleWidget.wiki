@@ -1,4 +1,4 @@
-* はじめに
+* [使い始める前に](https://github.com/KanCraft/kanColleWidget/wiki/%E4%BD%BF%E3%81%84%E3%81%AF%E3%81%98%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB)
 * [艦これウィジェットの使い方](https://github.com/KanCraft/kanColleWidget/wiki/%E8%89%A6%E3%81%93%E3%82%8C%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 * [βテスト版へ参加する](https://github.com/KanCraft/kanColleWidget/wiki/%CE%B2%E3%83%86%E3%82%B9%E3%83%88%E7%89%88%E3%81%B8%E5%8F%82%E5%8A%A0%E3%81%99%E3%82%8B)
 * [FAQ](https://github.com/KanCraft/kanColleWidget/wiki/FAQ)
