@@ -4,3 +4,4 @@
 * [**FAQ**](https://github.com/KanCraft/kanColleWidget/wiki/FAQ)
 * [**障害・メンテナンス情報**](https://github.com/KanCraft/kanColleWidget/wiki/%E9%9A%9C%E5%AE%B3%E3%83%BB%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E6%83%85%E5%A0%B1)
 * [**過去バージョンのzip置き場**](https://github.com/KanCraft/kanColleWidget/wiki/%E9%81%8E%E5%8E%BB%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%AEzip%E7%BD%AE%E3%81%8D%E5%A0%B4)
+* [**謝辞**](https://github.com/KanCraft/kanColleWidget/wiki/%E8%AC%9D%E8%BE%9E)
