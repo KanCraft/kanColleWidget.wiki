@@ -68,6 +68,12 @@ v2のコードが今後メンテされることはないので、v3で不足し�
 
 どうしても繰り返し失敗するときはキャプチャ範囲がずれている可能性があるので、[GitHubでissueを立ててください](https://github.com/KanCraft/kanColleWidget/issues)
 
+## ショートカットキーが以前のように動かない
+
+[拡張機能 > キーボードショートカット](chrome://extensions/shortcuts)から再割り当てして動くか確認してください(3.0.5の時点でスクショのみ対応しています)
+
+<img width="673" alt="スクリーンショット 2020-08-14 15 41 03" src="https://user-images.githubusercontent.com/24819529/90232224-4d61d680-de57-11ea-8ff1-6aeafaa8245c.png">
+
 # 手動でChrome拡張をアップデートしたい
 
 Chromeの拡張機能は、[GoogleChromeのポリシー](https://developer.chrome.com/extensions/autoupdate)にのっとってChrome再起動時に[自動でアップデート](https://support.google.com/chrome_webstore/answer/1054246?hl=ja)されるようになっています。しかし、今すぐ手動でアップデートしたい場合は、以下の手順に従ってやってみてください。
