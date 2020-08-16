@@ -74,6 +74,14 @@ v2のコードが今後メンテされることはないので、v3で不足し�
 
 <img width="673" alt="スクリーンショット 2020-08-14 15 41 03" src="https://user-images.githubusercontent.com/24819529/90232224-4d61d680-de57-11ea-8ff1-6aeafaa8245c.png">
 
+### Windows10でShift+Ctrl+0が使えない
+
+Windows10では `Shift+Ctrl+0` が、「艦これウィジェット」に限らず他のアプリケーションでも機能しないことがあるようです。これはWindows10のIMEの仕様変更によるものだとされています。
+
+Windows10ユーザーは他のショートカットキーを割り当ててください。
+
+参考:[Windows10で「Ctrl+Shift+0」が効かない件について - やしへいのメモ帳](https://yashihei.hatenablog.com/entry/2019/03/18/235304)
+
 # 手動でChrome拡張をアップデートしたい
 
 Chromeの拡張機能は、[GoogleChromeのポリシー](https://developer.chrome.com/extensions/autoupdate)にのっとってChrome再起動時に[自動でアップデート](https://support.google.com/chrome_webstore/answer/1054246?hl=ja)されるようになっています。しかし、今すぐ手動でアップデートしたい場合は、以下の手順に従ってやってみてください。
