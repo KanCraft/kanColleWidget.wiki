@@ -2,9 +2,13 @@
 
 ## v3のバグ報告・フィードバックはどこからすればいい？
 
-[GitHubでissueを立て](https://github.com/KanCraft/kanColleWidget/issues/new)るか[艦これウィジェットちゃん](https://twitter.com/KanColleWidget)にリプライを送ってください
+[GitHubでissueを立て](https://github.com/KanCraft/kanColleWidget/issues/)てください
 
-GitHub Issuesに上がっているものが優先的に対応されるのでTwitterでのリプライはGitHubを使えない場合の補助として考えてください
+## 艦これウィジェットちゃん`@KanColleWidget`にリプライじゃダメなの？
+
+[艦これウィジェットちゃん](https://twitter.com/KanColleWidget)は近代化改修によって**ほぼ自動化されました**
+
+バグ報告・要望は[GitHubでissueを立て](https://github.com/KanCraft/kanColleWidget/issues/)てください
 
 ## 急にUIが変わったんだけど？
 
