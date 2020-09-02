@@ -86,6 +86,12 @@ Windows10ユーザーは他のショートカットキーを割り当ててく�
 
 参考:[Windows10で「Ctrl+Shift+0」が効かない件について - やしへいのメモ帳](https://yashihei.hatenablog.com/entry/2019/03/18/235304)
 
+## ウィジェット画面を最前面に表示したい
+
+過去に艦これウィジェットでの実装は難しいと判断されています。: [ウィジェット画面の最前面固定 · Issue #1021 · KanCraft/kanColleWidget](https://github.com/KanCraft/kanColleWidget/issues/1021)
+
+任意のアプリを最前面に表示するフリーソフトが存在するので検索してみてください。
+
 # 手動でChrome拡張をアップデートしたい
 
 Chromeの拡張機能は、[GoogleChromeのポリシー](https://developer.chrome.com/extensions/autoupdate)にのっとってChrome再起動時に[自動でアップデート](https://support.google.com/chrome_webstore/answer/1054246?hl=ja)されるようになっています。しかし、今すぐ手動でアップデートしたい場合は、以下の手順に従ってやってみてください。
