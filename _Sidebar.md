@@ -8,3 +8,5 @@
 * [**謝辞**](https://github.com/KanCraft/kanColleWidget/wiki/%E8%AC%9D%E8%BE%9E)
 
 # 使い方など
+
+### [シアターモードとは](https://github.com/KanCraft/kanColleWidget/wiki/%5Bv4%5D-%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%89%E3%81%A8%E3%81%AF)
