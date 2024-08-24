@@ -7,4 +7,4 @@
 * [**過去バージョンのzip置き場**](https://github.com/KanCraft/kanColleWidget/wiki/%E9%81%8E%E5%8E%BB%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%81%AEzip%E7%BD%AE%E3%81%8D%E5%A0%B4)
 * [**謝辞**](https://github.com/KanCraft/kanColleWidget/wiki/%E8%AC%9D%E8%BE%9E)
 
-# テスト
+# 使い方など
